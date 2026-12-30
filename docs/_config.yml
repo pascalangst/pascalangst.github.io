@@ -30,7 +30,7 @@ email: pascal.angst@unibas.ch
 pub_year: 2023
 
 description: >- # this means to ignore newlines until "baseurl:"
-  Personal website
+  Evolutionary biologist at the University of Basel working on population genomics of *Daphnia* and its parasites
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://pascalangst.github.io" # the base hostname & protocol for your site, e.g. http://example.com
 twitter_username: pascalangst
